@@ -1,4 +1,23 @@
- :root{
+@media (max-width: 768px) {
+  .header__nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .header__list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .skafander__container, 
+  .cards__container {
+    grid-template-columns: 1fr;
+  }
+} 
+
+
+:root{
     --dark: #19191B;
  }
  
