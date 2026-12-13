@@ -61,7 +61,7 @@ ul {
 }
 .header__list-link:hover {
     transform: translateY(-2px);
-    color:  #a8d8ff;;
+    color:  #a8d8ff;
     
 }
 
@@ -91,6 +91,30 @@ ul {
     font-size: 20px;
     letter-spacing: -1px;
     line-height: 1.5;
+}
+
+.text{
+    position: relative;
+    background-color: #0b0d17;
+    font-family: "IBM Plex Sans", sans-serif;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.text__h1{
+    color: #ffffff;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 700;
+    font-size: 70px;
+    letter-spacing: -1px;
+}
+
+.text__p{
+    color: #ffffff;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 600;
+    font-size: 25px;
+    letter-spacing: -1px;
 }
 
 .skafander{
@@ -217,6 +241,7 @@ color: #ffffff;
     transition: all 0.2s ease;
 }
 
+
 .button:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5);
@@ -232,6 +257,25 @@ color: #ffffff;
       aspect-ratio: 4 / 3;
       object-fit: cover;
       object-position: top
+}
+
+.gold{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #D4AF37;
+    font-weight:6500;
+    font-size: 30px;
+}
+
+.margin{
+  margin-bottom: 5px;
+}
+
+.skafander__paragraph__1{
+  margin-top: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #D4AF37;
+    font-weight:700;
+    font-size: 30px;
 }
 
 .footer {
@@ -289,6 +333,44 @@ color: #ffffff;
 
 a{
     text-decoration: none;
+}
+
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 320px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.styled-input {
+  width: 100%;
+  box-sizing: border-box; /* Чтобы padding не ломал ширину */
+  padding: 10px 14px;
+  font-size: 16px;
+  color: #1f2937;
+  background-color: #ffffff;
+  border: 1.5px solid #d1d5db;
+  border-radius: 8px;
+  outline: none; /* Убираем стандартную синюю обводку браузера */
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Цвет текста-подсказки */
+.styled-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Эффект при наведении */
+.styled-input:hover {
+  border-color: #9ca3af;
+}
+
+/* Эффект при клике (фокусе) */
+.styled-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2); /* Мягкое свечение */
 }
 
 @media (max-width: 768px) {
